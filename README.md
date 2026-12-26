@@ -19,7 +19,7 @@
 
 <div dir="rtl">
 <table dir="rtl">
-<thead><tr><th>رقم المحاضرة</th><th>رابط الشرائح</th><th>عنوان المحاضرة</th><th></th><th>محتوى المحاضرة</th>المراجع (References)</tr></thead>
+<thead><tr><th>رقم المحاضرة</th><th>رابط الشرائح</th><th>عنوان المحاضرة</th><th>محتوى المحاضرة</th><th>المراجع (References)</th></tr></thead>
 <tbody>
 <tr>
 <td>1</td>
